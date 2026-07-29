@@ -37,7 +37,7 @@ COPY backend/package*.json ./backend/
 
 # Install Node dependencies
 WORKDIR /usr/src/app/backend
-RUN npm ci --only=production
+RUN npm install --omit=dev
 
 # Copy Python requirements
 WORKDIR /usr/src/app
